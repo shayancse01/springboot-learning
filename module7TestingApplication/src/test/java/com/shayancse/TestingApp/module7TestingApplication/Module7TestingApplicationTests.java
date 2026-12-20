@@ -2,9 +2,7 @@ package com.shayancse.TestingApp.module7TestingApplication;
 
 import lombok.extern.slf4j.Slf4j;
 import org.assertj.core.api.Assertions;
-import org.assertj.core.data.Offset;
 import org.junit.jupiter.api.*;
-import org.springframework.boot.test.context.SpringBootTest;
 
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
@@ -73,7 +71,7 @@ class Module7TestingApplicationTests {
 
 	double divideTwoNumbers(int a, int b) {
 		try {
-			return a / b;
+			return (double) a / b;
 		} catch (ArithmeticException e) {
 			log.error( " Arithmetic exception occurs: "+ e.getMessage());
 			throw new ArithmeticException("Tried to divide by zero");
